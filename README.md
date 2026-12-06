@@ -31,3 +31,9 @@ I build signal-level audio systems and Music Information Retrieval (MIR) tools f
 | **Song-Metadata-Annotator-app** | Offline Flask + SQLite + WaveSurfer corpus workbench for distributed musicology teams (multi-range *alapana*/*niraval*/*kalpanaswaram*/*sangathi*, motifs, emotions, MD5 inter-annotator merging). | [Repo](https://github.com/dhayanithi-svaromance/Song-Metadata-Annotator-app) |
 | **VoxSolo** | Verbatim bit-identical speaker isolation CLI + NLE/DAW exports (EDL/SRT/Audacity) + interactive HTML review player. | [Repo](https://github.com/dhayanithi-svaromance/voxsolo) · [PyPI](https://pypi.org/project/voxsolo/) · [Demo](https://dhayanithi-svaromance.github.io/voxsolo/) |
 | **Tamil-Lyrics-Sync-Player** | Silero VAD + Montreal Forced Aligner pipeline (+1.59 dB SNR, -31.2% phone-duration deviation) + synchronized lyric player. | [Repo](https://github.com/dhayanithi-svaromance/Tamil-Lyrics-Sync-Player) |
+
+### Talks & Community
+
+- **ISMIR 2026 (Abu Dhabi, UAE)** — Conference Volunteer ([Official Volunteers Directory](https://ismir2026.ismir.net/about/ismir-2026-volunteers))
+- **ADCx India 2025** — Speaker, *Source Separation for Indian Art Music*
+- **HST Indian Music Workshop 2025** — Presenter, *Gamaka Tracker Model for Carnatic Music*
