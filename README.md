@@ -4,7 +4,7 @@
 
 Audio AI & Music Tech Engineer · Intern at **Pitch Innovations** (Chennai, India)
 
-[Research Portfolio](https://dhayanithi-svaromance.github.io/) · [LinkedIn](https://www.linkedin.com/in/dhayanithi-svaromance/) · [PyPI](https://pypi.org/user/dhayanithi-svaromance/) · [Hugging Face](https://huggingface.co/dhayanithi-svaromance) · [dhayanithi.music28@gmail.com](mailto:dhayanithi.music28@gmail.com)
+[Portfolio](https://dhayanithi-svaromance.github.io/) · [CV](https://dhayanithi-svaromance.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/dhayanithi-svaromance/) · [PyPI](https://pypi.org/user/dhayanithi-svaromance/) · [Hugging Face](https://huggingface.co/dhayanithi-svaromance) · [dhayanithi.music28@gmail.com](mailto:dhayanithi.music28@gmail.com)
 
 ---
 
