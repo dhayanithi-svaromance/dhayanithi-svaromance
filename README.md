@@ -4,11 +4,11 @@
 
 AI Audio Engineer at **Pitch Innovations** (built AI plugin *Melody Masters*) · ISMIR 2026 Volunteer · ADCx India 2025 Speaker
 
-[Portfolio](https://dhayanithi-svaromance.github.io/) · [CV](https://dhayanithi-svaromance.github.io/cv/) · [Swara Game](https://dhayanithi-svaromance.github.io/play/) · [LinkedIn](https://www.linkedin.com/in/dhayanithi-svaromance/) · [PyPI](https://pypi.org/user/dhayanithi-svaromance/) · [Hugging Face](https://huggingface.co/dhayanithi-svaromance) · [dhayanithi.music28@gmail.com](mailto:dhayanithi.music28@gmail.com)
+[Portfolio](https://dhayanithi-svaromance.github.io/) · [CV](https://dhayanithi-svaromance.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/dhayanithi-svaromance/) · [PyPI](https://pypi.org/user/dhayanithi-svaromance/) · [Hugging Face](https://huggingface.co/dhayanithi-svaromance) · [dhayanithi.music28@gmail.com](mailto:dhayanithi.music28@gmail.com)
 
 ---
 
-Inspired by the book *Ikigai* and Valerio Velardo (*Musikalkemist*), **SVAROMANCE** brings together three things I care deeply about: **music**, **Tamil language & culture**, and **AI / agentic audio engineering**. Instead of taking a routine IT path after completing my B.Tech AIML coursework, I chose Indian music and speech tech—shipping the AI plugin **Melody Masters** over a year at Pitch Innovations, and leading research teams at Bannari Amman Institute of Technology's **Computational Epigraphy and Music Technology Lab** (under **Prof. Dr. V. T. Balamurugan**) across **Pann–Raga mapping**, **emotion relationships between songs**, and **Thiruppugazh – *Thathakaram* rhythmic alignment**.
+I build AI audio products and Indian music-technology tools under **SVAROMANCE**—combining music, Tamil language & culture, and modern machine learning (Transformers, deep learning, and agentic audio workflows). At **Pitch Innovations**, I spent a year of focused R&D and engineering building the AI audio plugin **Melody Masters**. Previously, I led student research teams at Bannari Amman Institute of Technology's **Computational Epigraphy and Music Technology Lab** (under **Prof. Dr. V. T. Balamurugan**) on **Pann–Raga correspondence**, **emotion relationships between songs**, and **Thiruppugazh – *Thathakaram* rhythmic alignment**, and independently build open-source tools like `voxsolo` and `Pann-Raga`.
 
 ### Focus & Skills
 
