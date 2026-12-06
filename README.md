@@ -4,34 +4,32 @@
 
 Audio AI & Music Tech Engineer · Intern at **Pitch Innovations** (Chennai, India)
 
-[LinkedIn](https://www.linkedin.com/in/dhayanithi-svaromance/) · [PyPI](https://pypi.org/user/dhayanithi-svaromance/) · [Hugging Face](https://huggingface.co/dhayanithi-svaromance) · [dhayanithi.music28@gmail.com](mailto:dhayanithi.music28@gmail.com)
+[Research Portfolio](https://dhayanithi-svaromance.github.io/) · [LinkedIn](https://www.linkedin.com/in/dhayanithi-svaromance/) · [PyPI](https://pypi.org/user/dhayanithi-svaromance/) · [Hugging Face](https://huggingface.co/dhayanithi-svaromance) · [dhayanithi.music28@gmail.com](mailto:dhayanithi.music28@gmail.com)
 
 ---
 
-I build practical audio systems at the intersection of **AI Audio**, **Agentic Audio Product Development**, and **Indian Music Technology**. Alongside signal processing and ML research, I lead projects and coordinate teams to ship clean, usable tools for musicians, editors, and researchers.
+I build signal-level audio systems and Music Information Retrieval (MIR) tools focused on **Indian classical & Tamil Pann music**. My work moves from **culturally grounded music representation** to **reproducible pitch/ornament analysis** and **dataset tooling**, alongside **agentic audio product development** and **leading cross-disciplinary teams** to ship usable software.
 
 ### Focus & Skills
 
-- **AI Audio** — Speaker diarization and bit-exact stem isolation, neural voice conversion (RVC / Seed-VC), F0 tracking and register/octave-error correction (RMVPE / pYIN / CREPE), Silero VAD, forced alignment, and multilingual dubbing pipelines.
-- **Agentic Audio Product Development** — Architecting multi-stage, automated audio workflows and agent-driven tooling that bridge raw models with production CLIs, web interfaces, and NLE/DAW exports.
-- **Indian Music Tech** — Computational Carnatic & Tamil Pann analysis (Scale, Grammar, and Ornament similarity), Shruti (`Sa`) and gamaka pitch tracking, microtonal synthesis, and corpus annotation systems.
-- **Leadership & Team Management** — Leading technical and domain-specific builds, aligning engineers with musicologists and non-technical annotators, managing distributed data collection, and owning delivery from prototype to release.
+- **AI Audio** — Neural F0 failure analysis & correction (RMVPE / pYIN / CREPE), speaker diarization & bit-exact stem isolation, neural voice conversion (RVC / Seed-VC), Silero VAD, forced alignment, and vocoder DSP fixes.
+- **Agentic Audio Product Development** — Architecting multi-stage, automated audio pipelines and agent-assisted evaluation workflows that turn DSP/ML research into reliable CLIs, web tools, and DAW/NLE exports.
+- **Indian Music Tech** — Computational Tamil Pann & Carnatic *raga* similarity (Scale, Grammar, Ornament), 5-limit Just Intonation modeling, circular Shruti (*Sa*) & *gamaka* tracking, and corpus annotation tools.
+- **Leadership & Team Management** — Coordinating engineers, musicologists, and distributed annotators; scoping research prototypes into reproducible benchmarks, dataset schemas, and open-source PRs.
 
 **Stack:** `Python` `PyTorch` `Librosa` `Praat / Parselmouth` `Pyannote` `Whisper` `FFmpeg` `Flask` `Streamlit` `SQLite`
 
 ---
 
-### Selected Work
+### Core Research & Engineering
 
-| Project | What it does | Links |
+| Repository | Focus & Evidence | Links |
 |---|---|---|
-| **VoxSolo** | Speaker diarization + verbatim voice isolation CLI. Silences overlapping dialogue, verifies bit-identical kept samples, and exports Resolve/Premiere/Audacity timelines and an HTML review player. | [Repo](https://github.com/dhayanithi-svaromance/voxsolo) · [PyPI](https://pypi.org/project/voxsolo/) · [Live Demo](https://dhayanithi-svaromance.github.io/voxsolo/) |
-| **Pann-Raga** | Bilingual (English / தமிழ்) Tamil Pann & Carnatic raga identification engine and Streamlit app built around a 3-layer similarity model (Scale, Grammar, Ornament). | [Repo](https://github.com/dhayanithi-svaromance/Pann-Raga) |
-| **Song Metadata Annotator** | Offline desktop/web annotation tool (Flask, SQLite, WaveSurfer) built for distributed musicology teams to tag ragam, thalam, pann, motifs, and emotions, with per-annotator DB merging. | [Repo](https://github.com/dhayanithi-svaromance/Song-Metadata-Annotator-app) |
-| **Applio (F0 & Vocoder R&D)** | RVC research branches adding RMVPE high/low-register octave correction, a pYIN hybrid F0 predictor, and RefineGAN unvoiced-noise fixes during rests. | [Repo](https://github.com/dhayanithi-svaromance/Applio) |
+| **Pann-Raga** | Three-layer Tamil Pann & Carnatic *raga* similarity engine (JI scale, swara transitions/n-grams, 2–12 Hz *gamaka*). LOSO benchmark on 98 tracks / 10 Panns: **45.92% Top-1** (up from 31.63%), **68.37% Top-3**, **+3.2x** similarity margin. | [Repo](https://github.com/dhayanithi-svaromance/Pann-Raga) |
+| **RMVPE-Register-Research** | Empirical diagnosis of RMVPE's **1040 Hz** octave cliff (0% stock accuracy 1045–1998 Hz, 402x subharmonic salience inversion), multi-rate correction patches, `hybrid[rmvpe+pyin]`, and RefineGAN rest fix. | [Repo](https://github.com/dhayanithi-svaromance/RMVPE-Register-Research) · [Fork](https://github.com/dhayanithi-svaromance/Applio) |
+| **Carnatic-Pitch-Tracking** | `pYIN` (`hop=256`) pitch tracker, circular Shruti estimation with *Pa* validation, and *gamaka* visualization (**-1.3c** tonic error, **10.8–11.8c** RMSE on synthetic *kampita* benchmark). | [Repo](https://github.com/dhayanithi-svaromance/Carnatic-Pitch-Tracking) |
+| **Song-Metadata-Annotator-app** | Offline Flask + SQLite + WaveSurfer corpus workbench for distributed musicology teams (multi-range *alapana*/*niraval*/*kalpanaswaram*/*sangathi*, motifs, emotions, MD5 inter-annotator merging). | [Repo](https://github.com/dhayanithi-svaromance/Song-Metadata-Annotator-app) |
+| **VoxSolo** | Verbatim bit-identical speaker isolation CLI + NLE/DAW exports (EDL/SRT/Audacity) + interactive HTML review player. | [Repo](https://github.com/dhayanithi-svaromance/voxsolo) · [PyPI](https://pypi.org/project/voxsolo/) · [Demo](https://dhayanithi-svaromance.github.io/voxsolo/) |
+| **Tamil-Lyrics-Sync-Player** | Silero VAD + Montreal Forced Aligner pipeline (+1.59 dB SNR, -31.2% phone-duration deviation) + synchronized lyric player. | [Repo](https://github.com/dhayanithi-svaromance/Tamil-Lyrics-Sync-Player) |
 
-### More Repositories
-
-- **Carnatic & Tamil Music:** [`Carnatic-Pitch-Tracking`](https://github.com/dhayanithi-svaromance/Carnatic-Pitch-Tracking) · [`Music-Note-Extraction-App`](https://github.com/dhayanithi-svaromance/Music-Note-Extraction-App) · [`IMEBuddy`](https://github.com/dhayanithi-svaromance/IMEBuddy) · [`Carnatic-24Key-Piano`](https://github.com/dhayanithi-svaromance/Carnatic-24Key-Piano)
-- **Audio & Speech Pipelines:** [`Tamil-Lyrics-Sync-Player`](https://github.com/dhayanithi-svaromance/Tamil-Lyrics-Sync-Player) · [`SeedVC-ZeroShot-Wrapper`](https://github.com/dhayanithi-svaromance/SeedVC-ZeroShot-Wrapper) · [`Orial-Labs-Dubbing`](https://github.com/dhayanithi-svaromance/Orial-Labs-Dubbing)
-- **Vision & OCR:** [`Thiran-Suzhiyam`](https://github.com/dhayanithi-svaromance/Thiran-Suzhiyam)
+*(Prior co-authored study: "Computational Analysis and Classification of The Pann Isai System of Indian Art Music" — Balamurugan Varadarajan, Dhayanithi Arumugam, Meenakshi V; Centre for Computational Epigraphy and Music Technology — 735 Othuvar segments / 12.5 h across 3 Panns.)*
