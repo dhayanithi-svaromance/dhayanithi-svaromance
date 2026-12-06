@@ -8,7 +8,7 @@ Audio AI & Music Tech Engineer · Intern at **Pitch Innovations** (Chennai, Indi
 
 ---
 
-I build signal-level audio systems and Music Information Retrieval (MIR) tools focused on **Indian classical & Tamil Pann music**. My work moves from **culturally grounded music representation** to **reproducible pitch/ornament analysis** and **dataset tooling**, alongside **agentic audio product development** and **leading cross-disciplinary teams** to ship usable software.
+I build signal-level audio systems and Music Information Retrieval (MIR) tools under my personal AI Audio & Music Tech brand **SVAROMANCE** (inspired by Valerio Velardo / *Musikalkemist*). At Bannari Amman Institute of Technology's **Computational Epigraphy and Music Technology Lab** (led by **Prof. Dr. V. T. Balamurugan**), I led research teams working on **Pann–Raga mapping**, **emotion relationships between songs**, and **Thiruppugazh – *Thathakaram* rhythmic alignment**.
 
 ### Focus & Skills
 
